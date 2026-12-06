@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crewai-zambo"
+version = "0.1.7"
+description = "Verifiable AER-1 execution receipts for CrewAI agents, plus Zambo's 153 MCP work tools as CrewAI tools: run real jobs, every result carries a verifiable receipt. Free 72-hour trial, then $0.99 Day Pass or $29 Pass."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["crewai", "ai agent receipt", "verifiable receipt", "observability", "mcp", "verifiable-execution-receipts", "execution-receipts", "verifiable-receipt"]
+authors = [{name = "Zambo"}]
+dependencies = []
+
+[project.urls]
+Homepage = "https://zambo.dev"
+Documentation = "https://zambo.dev/integrations/crewai-receipts/"
+
+[tool.setuptools.packages.find]
+where = ["."]
