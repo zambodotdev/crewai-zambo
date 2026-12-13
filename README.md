@@ -10,7 +10,7 @@ Two ways to put Zambo to work in CrewAI:
    [zambo.dev](https://zambo.dev).
 
 **Zambo** ([zambo.dev](https://zambo.dev)) is the verifiable work layer
-for AI: 153 tools behind one MCP endpoint
+for AI: 154 tools behind one MCP endpoint
 ([zambo.dev/mcp](https://zambo.dev/mcp)), and a verifiable receipt for
 every job. Receipts follow [AER-1](https://zambo.dev/aer-1/), the IETF
 draft for verifiable execution receipts created by Brennan Zambo.
@@ -69,10 +69,10 @@ print(tool.run(tool_name="live_price", arguments={"symbol": "ETH"}))
 
 ## Trial and pricing
 
-Claim the free 72-hour trial at
-[zambo.dev/pricing/#free-trial](https://zambo.dev/pricing/#free-trial):
-an email-verified key, no card. The trial timer starts after your first
-successful work tool, not at claim time. After the trial:
+Start the free 72-hour trial inside the MCP
+(https://zambo.dev/mcp): call request_trial with your email, open the
+confirmation link it sends you, and your 72 hours start on your first
+real work call, not at claim time. No card. After the trial:
 
 - **Day Pass** — $0.99 for 24 hours
 - **Zambo Pass** — $29 for 30 days
