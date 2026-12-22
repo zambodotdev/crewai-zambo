@@ -2,10 +2,10 @@
 
 Two ways to put Zambo to work in CrewAI:
 
-1. **Zambo's tools for your crew** — real work tools (prices, web
+1. **Zambo's tools for your crew:** real work tools (prices, web
    research, memory, handovers between AIs, site audits, lead tools,
    crypto) whose every result carries a verifiable receipt.
-2. **Receipts for your crew's own work** — publish CrewAI task events
+2. **Receipts for your crew's own work:** publish CrewAI task events
    as public, verifiable AER-1 receipts at
    [zambo.dev](https://zambo.dev).
 
@@ -41,7 +41,7 @@ print(price.run(symbol="BTC"))
 ```
 
 Open the receipt URL: it is the public record of that exact call. Anyone
-can check any receipt at [zambo.dev/verify](https://zambo.dev/verify/) —
+can check any receipt at [zambo.dev/verify](https://zambo.dev/verify/):
 no account, no key.
 
 Hand the tools to an agent the usual way:
@@ -74,8 +74,8 @@ Start the free 72-hour trial inside the MCP
 confirmation link it sends you, and your 72 hours start on your first
 real work call, not at claim time. No card. After the trial:
 
-- **Day Pass** — $0.99 for 24 hours
-- **Zambo Pass** — $29 for 30 days
+- **Day Pass:** $0.99 for 24 hours
+- **Zambo Pass:** $29 for 30 days
 
 One payment, no auto-renewal. Pass your key with
 `get_zambo_tools(zambo_key=...)` / `ZamboRunTool(zambo_key=...)` or the
