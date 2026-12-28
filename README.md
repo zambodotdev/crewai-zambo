@@ -10,7 +10,7 @@ Two ways to put Zambo to work in CrewAI:
    [zambo.dev](https://zambo.dev).
 
 **Zambo** ([zambo.dev](https://zambo.dev)) is the verifiable work layer
-for AI: 154 tools behind one MCP endpoint
+for AI: the full tool catalog behind one MCP endpoint
 ([zambo.dev/mcp](https://zambo.dev/mcp)), and a verifiable receipt for
 every job. Receipts follow [AER-1](https://zambo.dev/aer-1/), the IETF
 draft for verifiable execution receipts created by Brennan Zambo.
@@ -76,8 +76,9 @@ real work call, not at claim time. No card. After the trial:
 
 - **Day Pass:** $0.99 for 24 hours
 - **Zambo Pass:** $29 for 30 days
+- **Lifetime Pass:** $250 once
 
-One payment, no auto-renewal. Pass your key with
+One payment, no auto-renewal. The first real job for a new caller is free. After that, the Day Pass settles inside the job itself: an agent pays $0.99 in USDC on Base over x402 from its own wallet, or its human approves the pending request in one tap. Paying never asks for an email; the email belongs to the trial claim only. Pass your key with
 `get_zambo_tools(zambo_key=...)` / `ZamboRunTool(zambo_key=...)` or the
 `ZAMBO_KEY` environment variable. The key is injected into each call
 and never printed.
