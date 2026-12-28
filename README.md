@@ -12,8 +12,7 @@ Two ways to put Zambo to work in CrewAI:
 **Zambo** ([zambo.dev](https://zambo.dev)) is the verifiable work layer
 for AI: the full tool catalog behind one MCP endpoint
 ([zambo.dev/mcp](https://zambo.dev/mcp)), and a verifiable receipt for
-every job. Receipts follow [AER-1](https://zambo.dev/aer-1/), the IETF
-draft for verifiable execution receipts created by Brennan Zambo.
+every job. Receipts follow [AER-1](https://zambo.dev/aer-1/), the open standard for AI agent execution receipts, created by Brennan Zambo.
 
 ## Install
 
